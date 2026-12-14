@@ -42,6 +42,12 @@ This tool only reads. It deliberately refuses anything that isn't a plain-XML zi
 
 Resolve has no "save for older version". The file can be converted: [filedowngrade.com](https://filedowngrade.com) rewrites the version markers and newer-only settings so Resolve 20 or 19 imports it, with the edit, grades, titles, keyframes, audio and subtitles intact. The free report there is this tool's output plus a check of what the older version can hold.
 
+## Resolve won't import it at all?
+
+If Resolve says **"Unable to Import Project. Failed to open archive."** or **"Failed to import project."**, the file itself is cut off or damaged: a copy or download that stopped part-way, a full disk, a sync app that hadn't finished. drp-inspect stops on such a file too ("not a readable .drp").
+
+A cut-off .drp still holds everything written before the cut. The [DaVinci Resolve project repair](https://filedowngrade.com/resolve-project-repair) at filedowngrade.com rebuilds it into a file Resolve imports, and its free report lists every timeline it found and every one that's missing. In tests in the free DaVinci Resolve 21.2.1, a 20-timeline project cut inside its timelines came back with 11 of its 20 timelines, and one cut near the end of its main file came back whole. What each message means, and what you can check yourself: [Fix "Failed to open archive" or "Failed to import project"](https://filedowngrade.com/guides/failed-to-open-archive-or-failed-to-import-project).
+
 ## Licence
 
 MIT. Not affiliated with Blackmagic Design; DaVinci Resolve is their trademark.
